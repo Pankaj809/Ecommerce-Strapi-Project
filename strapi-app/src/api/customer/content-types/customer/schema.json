@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "customers",
+  "info": {
+    "singularName": "customer",
+    "pluralName": "customers",
+    "displayName": "Customer"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Fullname": {
+      "type": "string"
+    },
+    "Address": {
+      "type": "string"
+    },
+    "UID": {
+      "type": "uid",
+      "targetField": ""
+    },
+    "PhoneNumber": {
+      "type": "biginteger"
+    },
+    "Email": {
+      "type": "string"
+    }
+  }
+}
